@@ -123,8 +123,8 @@ ggtex(p, out, animate = c(2, 3), title = "Fuel use")
 #> \begin{frame}{Fuel use}
 #>   \centering
 #>   % gganimslide: static 1 | 2 geom_smooth | 3 geom_point
-#>   \only<1>{\includegraphics[width=\linewidth,page=1]{/tmp/RtmpJu6alI/file18f077f875d6.pdf}}%
-#>   \only<2>{\includegraphics[width=\linewidth,page=2]{/tmp/RtmpJu6alI/file18f077f875d6.pdf}}%
-#>   \only<3->{\includegraphics[width=\linewidth,page=3]{/tmp/RtmpJu6alI/file18f077f875d6.pdf}}%
+#>   \only<1>{\includegraphics[width=\linewidth,page=1]{/tmp/Rtmpa52Lvh/file195833ace87a.pdf}}%
+#>   \only<2>{\includegraphics[width=\linewidth,page=2]{/tmp/Rtmpa52Lvh/file195833ace87a.pdf}}%
+#>   \only<3->{\includegraphics[width=\linewidth,page=3]{/tmp/Rtmpa52Lvh/file195833ace87a.pdf}}%
 #> \end{frame} 
 ```
