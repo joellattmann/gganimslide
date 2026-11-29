@@ -1,7 +1,6 @@
 # gganimslide <img src="man/figures/logo.png" align="right" height="139" alt="" />
 
 <!-- badges: start -->
-[![Status: beta](https://img.shields.io/badge/status-beta-F2FF00.svg)](https://github.com/joellattmann/gganimslide)
 [![Lifecycle: experimental](https://img.shields.io/badge/lifecycle-experimental-orange.svg)](https://lifecycle.r-lib.org/articles/stages.html#experimental)
 [![GitHub release](https://img.shields.io/github/v/release/joellattmann/gganimslide?include_prereleases&color=002FA7)](https://github.com/joellattmann/gganimslide/releases)
 [![License: MIT](https://img.shields.io/badge/license-MIT-002FA7.svg)](LICENSE)

@@ -2,13 +2,15 @@ cff-version: 1.2.0
 message: "If you use gganimslide, please cite it as below."
 type: software
 title: "gganimslide: Reveal ggplot2 Layers Step by Step in PowerPoint and Beamer Slides"
-version: 0.1.0
-date-released: 2026-11-19
+version: 0.2.0
+date-released: 2026-11-20
 license: MIT
 repository-code: "https://github.com/joellattmann/gganimslide"
+url: "https://joellattmann.github.io/gganimslide/"
 authors:
   - family-names: Lattmann
     given-names: "Joël Frédéric"
+    orcid: "https://orcid.org/0009-0002-9551-1876"
 keywords:
   - R
   - ggplot2
