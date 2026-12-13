@@ -10,7 +10,8 @@ plot_components(p)
 \item{p}{A plot made with [steps()], or plot code.}
 }
 \value{
-A data frame with one row per component, invisibly; it is printed.
+A data frame of class `gganimslide_components` with one row per
+  component; it prints as a table.
 }
 \description{
 Shows how the numbers in `animate` map onto the plot's components for each

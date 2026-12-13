@@ -42,7 +42,8 @@ steps <- function(plot) {
 #' `scope`. Needs a plot made with [steps()] (or the plot code itself).
 #'
 #' @param p A plot made with [steps()], or plot code.
-#' @return A data frame with one row per component, invisibly; it is printed.
+#' @return A data frame of class `gganimslide_components` with one row per
+#'   component; it prints as a table.
 #' @export
 plot_components <- function(p) {
   comp <- resolve_components(substitute(p), parent.frame(), p, required = TRUE)
@@ -55,10 +56,17 @@ plot_components <- function(p) {
     layers = ifelse(is_layer, cumsum(is_layer), NA),
     stringsAsFactors = FALSE
   )
-  shown <- out
-  for (v in c("all", "all_but_theme", "layers")) shown[[v]] <- ifelse(is.na(out[[v]]), "-", out[[v]])
+  class(out) <- c("gganimslide_components", "data.frame")
+  out
+}
+
+#' @export
+print.gganimslide_components <- function(x, ...) {
+  shown <- x
+  class(shown) <- "data.frame"
+  for (v in c("all", "all_but_theme", "layers")) shown[[v]] <- ifelse(is.na(shown[[v]]), "-", shown[[v]])
   print(shown, row.names = FALSE, right = FALSE)
-  invisible(out)
+  invisible(x)
 }
 
 # --- internals -------------------------------------------------------------

@@ -171,7 +171,7 @@ ggppt <- function(p, file = NULL, animate = NULL,
   append_animations(sld, spids[targets], effect, trigger, as.integer(round(duration * 1000)), exit = exits)
 
   if (is.null(file)) return(doc)
-  print(doc, target = file)
+  utils::getS3method("print", "rpptx")(doc, target = file)
   invisible(file)
 }
 

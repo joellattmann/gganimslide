@@ -4,7 +4,7 @@
 [![Lifecycle: experimental](https://img.shields.io/badge/lifecycle-experimental-orange.svg)](https://lifecycle.r-lib.org/articles/stages.html#experimental)
 [![GitHub release](https://img.shields.io/github/v/release/joellattmann/gganimslide?include_prereleases&color=002FA7)](https://github.com/joellattmann/gganimslide/releases)
 [![License: MIT](https://img.shields.io/badge/license-MIT-002FA7.svg)](LICENSE)
-[![pkgdown](https://img.shields.io/badge/docs-pkgdown-002FA7.svg)](https://joellattmann.github.io/gganimslide)
+[![pkgdown](https://img.shields.io/badge/docs-pkgdown-002FA7.svg)](https://joellattmann.github.io/gganimslide/)
 <!-- badges: end -->
 
 `gganimslide` lets you animate the layers of your ggplots for **PowerPoint** or **LaTeX beamer** presentations. In PowerPoint, the layers become editable vector shapes, allowing for further customisation after the slide has been created with `ggppt()`. Native PowerPoint animations are written into the slide. `ggtex()` writes a multi-page PDF and the frame code as a `.tex` file.
@@ -152,4 +152,4 @@ If you use `gganimslide` in your work, please cite it:
 citation("gganimslide")
 ```
 
-> Lattmann, J. F. (2026). *gganimslide: Reveal ggplot2 Layers Step by Step in PowerPoint and Beamer Slides*. R package version 0.2.0. https://github.com/joellattmann/gganimslide
+> Lattmann, J. F. (2026). *gganimslide: Reveal ggplot2 Layers Step by Step in PowerPoint and beamer Slides*. R package version 0.2.1. https://github.com/joellattmann/gganimslide

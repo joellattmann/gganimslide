@@ -1,3 +1,7 @@
+# gganimslide 0.2.1
+
+* Addressed CRAN review: software names in DESCRIPTION quoted with correct case; no direct console output (`plot_components()` now returns an object with a `print()` method).
+
 # gganimslide 0.2.0
 
 ## New features

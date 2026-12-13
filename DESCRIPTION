@@ -1,7 +1,7 @@
 Package: gganimslide
 Type: Package
-Title: Reveal 'ggplot2' Layers Step by Step in 'PowerPoint' and 'Beamer' Slides
-Version: 0.2.0
+Title: Reveal 'ggplot2' Layers Step by Step in 'PowerPoint' and 'beamer' Slides
+Version: 0.2.1
 Authors@R: person("Joël Frédéric", "Lattmann", role = c("aut", "cre"),
     email = "jlattmann@student.ethz.ch")
 Description: Turns a saved 'ggplot2' object into an animated slide in which
@@ -20,6 +20,7 @@ Imports:
     grDevices,
     grid,
     stats,
+    utils,
     officer (>= 0.6.2),
     rvg (>= 0.3.0),
     xml2
