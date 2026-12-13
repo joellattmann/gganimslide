@@ -1,5 +1,13 @@
 # Changelog
 
+## gganimslide 0.2.1
+
+- Addressed CRAN review: software names in DESCRIPTION quoted with
+  correct case; no direct console output
+  ([`plot_components()`](https://joellattmann.github.io/gganimslide/reference/plot_components.md)
+  now returns an object with a
+  [`print()`](https://rdrr.io/r/base/print.html) method).
+
 ## gganimslide 0.2.0
 
 ### New features

@@ -193,7 +193,7 @@ citation("gganimslide")
 ```
 
 > Lattmann, J. F. (2026). *gganimslide: Reveal ggplot2 Layers Step by
-> Step in PowerPoint and Beamer Slides*. R package version 0.2.0.
+> Step in PowerPoint and beamer Slides*. R package version 0.2.1.
 > <https://github.com/joellattmann/gganimslide>
 
 # Package index

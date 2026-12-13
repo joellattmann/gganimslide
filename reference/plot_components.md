@@ -18,4 +18,5 @@ plot_components(p)
 
 ## Value
 
-A data frame with one row per component, invisibly; it is printed.
+A data frame of class \`gganimslide_components\` with one row per
+component; it prints as a table.
